@@ -1,6 +1,6 @@
 const testimonials = [
   {
-    name: 'Ava Thompson',
+    name: 'Dummy',
     title: 'Product Designer at BloomTech',
     review: 'Working with Meshach was an absolute delight. His attention to detail and creative problem-solving elevated our UI to the next level.',
     image: '/src/assets/images/ava-th.jpg'
